@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- Hammer head -->
+  <rect x="20" y="30" width="40" height="15" fill="#4E342E" rx="2"/>
+  <!-- Hammer handle -->
+  <rect x="35" y="45" width="10" height="40" fill="#8D6E63" rx="5"/>
+  <!-- Hammer claw -->
+  <path d="M 20 30 L 10 20 L 15 15 L 25 25 Z" fill="#4E342E"/>
+  <path d="M 60 30 L 70 20 L 65 15 L 55 25 Z" fill="#4E342E"/>
+  <!-- Decorative wood grain lines on handle -->
+  <line x1="37" y1="50" x2="43" y2="50" stroke="#4E342E" stroke-width="0.5" opacity="0.3"/>
+  <line x1="37" y1="60" x2="43" y2="60" stroke="#4E342E" stroke-width="0.5" opacity="0.3"/>
+  <line x1="37" y1="70" x2="43" y2="70" stroke="#4E342E" stroke-width="0.5" opacity="0.3"/>
+</svg>
+

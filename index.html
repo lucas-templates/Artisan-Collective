@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Artisan Collective - Own a Piece of Human Heritage</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container">
+            <p class="mb-0 text-center">Each piece tells a story.</p>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar navbar-expand-lg">
+            <div class="container">
+                <a class="navbar-brand" href="#">
+                    <i class="bi bi-hammer"></i>
+                    <span>Artisan Collective</span>
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="#stories">Maker Stories</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#products">Products</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#customize">Customize</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#about">About</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="row align-items-center min-vh-75">
+                <div class="col-lg-6">
+                    <h1 class="hero-title">Own a Piece of Human Heritage</h1>
+                    <p class="hero-subtitle">Discover handcrafted treasures from master artisans around the world. Each creation carries the soul of its maker and the story of generations.</p>
+                    <div class="hero-buttons">
+                        <a href="#stories" class="btn btn-primary btn-lg">Explore Stories</a>
+                        <a href="#products" class="btn btn-outline-primary btn-lg">Shop Collection</a>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="hero-image">
+                        <div class="artisan-showcase">
+                            <i class="bi bi-hand-index"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Maker Stories Section -->
+    <section id="stories" class="stories-section">
+        <div class="container">
+            <div class="section-header text-center mb-5">
+                <h2 class="section-title">Maker Stories</h2>
+                <p class="section-subtitle">Meet the artisans behind each masterpiece</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="story-card">
+                        <div class="story-video-container">
+                            <video class="story-video" poster="https://via.placeholder.com/400x300/F5E9DA/8D6E63?text=Pottery+Master" muted>
+                                <source src="#" type="video/mp4">
+                            </video>
+                            <button class="play-btn" onclick="playStory(this)">
+                                <i class="bi bi-play-fill"></i>
+                            </button>
+                        </div>
+                        <div class="story-content">
+                            <h3>Maria's Pottery</h3>
+                            <p class="story-location"><i class="bi bi-geo-alt"></i> Oaxaca, Mexico</p>
+                            <p class="story-description">Three generations of ceramic artistry, shaping clay into vessels that honor ancient traditions.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="story-card">
+                        <div class="story-video-container">
+                            <video class="story-video" poster="https://via.placeholder.com/400x300/F5E9DA/8D6E63?text=Textile+Weaver" muted>
+                                <source src="#" type="video/mp4">
+                            </video>
+                            <button class="play-btn" onclick="playStory(this)">
+                                <i class="bi bi-play-fill"></i>
+                            </button>
+                        </div>
+                        <div class="story-content">
+                            <h3>Ahmed's Textiles</h3>
+                            <p class="story-location"><i class="bi bi-geo-alt"></i> Marrakech, Morocco</p>
+                            <p class="story-description">Handwoven fabrics dyed with natural indigo, each thread a testament to patience and skill.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="story-card">
+                        <div class="story-video-container">
+                            <video class="story-video" poster="https://via.placeholder.com/400x300/F5E9DA/8D6E63?text=Wood+Carver" muted>
+                                <source src="#" type="video/mp4">
+                            </video>
+                            <button class="play-btn" onclick="playStory(this)">
+                                <i class="bi bi-play-fill"></i>
+                            </button>
+                        </div>
+                        <div class="story-content">
+                            <h3>Yuki's Woodwork</h3>
+                            <p class="story-location"><i class="bi bi-geo-alt"></i> Kyoto, Japan</p>
+                            <p class="story-description">Precision and mindfulness in every carve, transforming reclaimed wood into functional art.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products-section">
+        <div class="container">
+            <div class="section-header text-center mb-5">
+                <h2 class="section-title">Handcrafted Collection</h2>
+                <p class="section-subtitle">Curated pieces from master artisans</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-3">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://via.placeholder.com/300x300/F5E9DA/8D6E63?text=Ceramic+Bowl" alt="Ceramic Bowl">
+                        </div>
+                        <div class="product-info">
+                            <h4>Hand-Thrown Bowl</h4>
+                            <p class="product-artisan">by Maria</p>
+                            <p class="product-price">$85</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://via.placeholder.com/300x300/F5E9DA/303F9F?text=Indigo+Scarf" alt="Indigo Scarf">
+                        </div>
+                        <div class="product-info">
+                            <h4>Indigo Dyed Scarf</h4>
+                            <p class="product-artisan">by Ahmed</p>
+                            <p class="product-price">$120</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://via.placeholder.com/300x300/F5E9DA/8D6E63?text=Wooden+Tray" alt="Wooden Tray">
+                        </div>
+                        <div class="product-info">
+                            <h4>Reclaimed Wood Tray</h4>
+                            <p class="product-artisan">by Yuki</p>
+                            <p class="product-price">$95</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://via.placeholder.com/300x300/F5E9DA/8D6E63?text=Handwoven+Basket" alt="Handwoven Basket">
+                        </div>
+                        <div class="product-info">
+                            <h4>Handwoven Basket</h4>
+                            <p class="product-artisan">by Elena</p>
+                            <p class="product-price">$75</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Customization Section -->
+    <section id="customize" class="customize-section">
+        <div class="container">
+            <div class="section-header text-center mb-5">
+                <h2 class="section-title">Customize Your Piece</h2>
+                <p class="section-subtitle">Make it uniquely yours</p>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="customization-tool">
+                        <div class="customization-preview">
+                            <div id="preview-item" class="preview-item">
+                                <i class="bi bi-cup"></i>
+                            </div>
+                        </div>
+                        <div class="customization-options">
+                            <div class="option-group">
+                                <label>Material</label>
+                                <div class="btn-group" role="group">
+                                    <input type="radio" class="btn-check" name="material" id="material-clay" value="clay" checked>
+                                    <label class="btn btn-outline-primary" for="material-clay">Clay</label>
+                                    <input type="radio" class="btn-check" name="material" id="material-wood" value="wood">
+                                    <label class="btn btn-outline-primary" for="material-wood">Wood</label>
+                                    <input type="radio" class="btn-check" name="material" id="material-textile" value="textile">
+                                    <label class="btn btn-outline-primary" for="material-textile">Textile</label>
+                                </div>
+                            </div>
+                            <div class="option-group">
+                                <label>Color</label>
+                                <div class="color-picker">
+                                    <button class="color-btn active" data-color="clay" style="background-color: #8D6E63;" onclick="changeColor(this)"></button>
+                                    <button class="color-btn" data-color="indigo" style="background-color: #303F9F;" onclick="changeColor(this)"></button>
+                                    <button class="color-btn" data-color="brown" style="background-color: #4E342E;" onclick="changeColor(this)"></button>
+                                    <button class="color-btn" data-color="linen" style="background-color: #F5E9DA;" onclick="changeColor(this)"></button>
+                                </div>
+                            </div>
+                            <div class="option-group">
+                                <label>Size</label>
+                                <select class="form-select" id="size-select" onchange="changeSize(this.value)">
+                                    <option value="small">Small</option>
+                                    <option value="medium" selected>Medium</option>
+                                    <option value="large">Large</option>
+                                </select>
+                            </div>
+                            <div class="option-group">
+                                <label>Personalization</label>
+                                <input type="text" class="form-control" id="personalization" placeholder="Add initials or message" oninput="updatePersonalization(this.value)">
+                            </div>
+                            <button class="btn btn-primary btn-lg w-100 mt-4" onclick="saveCustomization()">Save Customization</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <p class="mb-0">© 2025 Artisan Collective. Developed by <a href="https://rivertheme.com/" target="_blank" class="copyright-link">RiverTheme</a></p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <a href="#" class="footer-link">Privacy</a>
+                    <a href="#" class="footer-link">Terms</a>
+                    <a href="#" class="footer-link">Contact</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
+
